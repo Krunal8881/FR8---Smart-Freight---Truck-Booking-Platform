@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="380" y1="0" x2="380" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF5F6"/>
+      <stop offset="1" stop-color="#C8DFE5"/>
+    </linearGradient>
+    <linearGradient id="road" x1="70" y1="340" x2="710" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#718A9A"/>
+      <stop offset="1" stop-color="#526D81"/>
+    </linearGradient>
+    <linearGradient id="truck" x1="305" y1="240" x2="559" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F48C06"/>
+      <stop offset="1" stop-color="#E85D04"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <style>
+      .route { stroke-dasharray: 9 10; animation: route-flow 18s linear infinite; }
+      .truck-motion { animation: truck-bob 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .pin-pulse { animation: pin-pulse 2.2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes route-flow { to { stroke-dashoffset: -190; } }
+      @keyframes truck-bob { 50% { transform: translateY(-2px); } }
+      @keyframes pin-pulse { 50% { opacity: .48; transform: scale(1.13); } }
+      @media (prefers-reduced-motion: reduce) {
+        .route, .truck-motion, .pin-pulse { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect width="760" height="420" rx="18" fill="url(#sky)"/>
+  <circle cx="615" cy="82" r="44" fill="#FFBA08" opacity=".8"/>
+  <circle cx="615" cy="82" r="61" fill="#FFBA08" opacity=".14"/>
+  <path d="M0 224C98 184 144 208 225 190c78-18 126-4 197 9 96 18 179-4 338-35v145H0V224Z" fill="#B5D2D7"/>
+  <path d="M0 250c103-28 173-18 251-9 96 12 168 5 259-21 78-22 164-12 250 0v115H0V250Z" fill="#A3C5CD"/>
+  <g opacity=".8" fill="#EDF4F2">
+    <path d="M55 177h91v76H55z"/><path d="M45 177l55-41 56 41H45Z"/>
+    <path d="M78 197h18v23H78zM108 197h18v23h-18z"/>
+  </g>
+  <g>
+    <path d="M527 151h172v115H527z" fill="#F5F1E8"/>
+    <path d="M512 152l101-54 101 54H512Z" fill="#647C8B"/>
+    <path d="M552 178h121v88H552z" fill="#D9E5E3"/>
+    <path d="M574 191h76v75h-76z" fill="#91B4BE"/>
+    <path d="M590 207h47v59h-47z" fill="#F7FAF7"/>
+    <path d="M538 167h27v29h-27zM656 167h27v29h-27z" fill="#B7D0D3"/>
+    <path d="M538 266h161" stroke="#607A88" stroke-width="5"/>
+  </g>
+  <path d="M31 317c141-31 215 26 341 7 132-20 212-51 357-15v111H31V317Z" fill="url(#road)"/>
+  <path d="M54 355c129-21 202 20 326 3 114-16 226-45 333-19" stroke="#DCE7E5" stroke-width="5" stroke-linecap="round" stroke-dasharray="20 20" opacity=".8"/>
+  <path class="route" d="M110 295c102-63 203-31 285-61 88-31 151-48 247-6" stroke="#D00000" stroke-width="4" stroke-linecap="round"/>
+  <g class="pin-pulse">
+    <circle cx="111" cy="295" r="15" fill="#F48C06" opacity=".24"/>
+    <circle cx="111" cy="295" r="6" fill="#6A040F"/>
+  </g>
+  <g class="pin-pulse">
+    <circle cx="642" cy="228" r="15" fill="#F48C06" opacity=".24"/>
+    <circle cx="642" cy="228" r="6" fill="#6A040F"/>
+  </g>
+  <g class="truck-motion">
+    <ellipse cx="432" cy="337" rx="117" ry="12" fill="#03071E" opacity=".2" filter="url(#shadow)"/>
+    <path d="M310 254c0-7 6-13 13-13h138c8 0 14 6 14 14v73H310v-74Z" fill="url(#truck)"/>
+    <path d="M475 275h46c8 0 15 4 20 10l23 30v13H475v-53Z" fill="#FAA307"/>
+    <path d="M495 283h23c4 0 7 2 9 5l15 19h-47v-24Z" fill="#D8EEF0"/>
+    <path d="M324 253h124v11H324z" fill="#F9B26F" opacity=".7"/>
+    <path d="M338 277h83" stroke="#FFF4E7" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <path d="M338 289h56" stroke="#FFF4E7" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+    <path d="M342 305h53" stroke="#17334D" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    <path d="M454 267v58" stroke="#6A040F" stroke-width="3"/>
+    <path d="M310 313h253v16H310z" fill="#370617"/>
+    <circle cx="361" cy="332" r="17" fill="#03071E"/>
+    <circle cx="361" cy="332" r="7" fill="#C5D1D1"/>
+    <circle cx="510" cy="332" r="17" fill="#03071E"/>
+    <circle cx="510" cy="332" r="7" fill="#C5D1D1"/>
+    <path d="M310 286h-13v19h13" fill="#FFBA08"/>
+    <rect x="537" y="307" width="20" height="5" rx="2.5" fill="#FFF1DB"/>
+  </g>
+  <g>
+    <rect x="30" y="26" width="154" height="43" rx="12" fill="white" fill-opacity=".92"/>
+    <circle cx="51" cy="47" r="8" fill="#EAF4EF"/>
+    <path d="m47.5 47 2.2 2.2 4.8-5" stroke="#23734F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="67" y="45" fill="#263D52" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".7">PICKUP READY</text>
+    <text x="67" y="58" fill="#7B8C98" font-family="Arial, sans-serif" font-size="8">Shipment journey preview</text>
+  </g>
+  <g>
+    <rect x="562" y="316" width="164" height="43" rx="12" fill="white" fill-opacity=".94"/>
+    <circle cx="584" cy="337" r="8" fill="#FFF1DB"/>
+    <path d="M584 333v5l3 2" stroke="#9D0208" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="600" y="335" fill="#263D52" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".6">DELIVERY MILESTONE</text>
+    <text x="600" y="348" fill="#7B8C98" font-family="Arial, sans-serif" font-size="8">Status updates in the demo</text>
+  </g>
+</svg>

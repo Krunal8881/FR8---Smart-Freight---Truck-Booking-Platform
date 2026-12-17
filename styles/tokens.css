@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  --navy-950: #03071e;
+  --navy-900: #370617;
+  --navy-800: #6a040f;
+  --navy-700: #9d0208;
+  --accent-700: #d00000;
+  --accent-600: #dc2f02;
+  --accent-500: #e85d04;
+  --accent-400: #f48c06;
+  --accent-300: #faa307;
+  --accent-200: #ffba08;
+  --accent-100: #fff1db;
+  --ink: #03071e;
+  --muted: #52677e;
+  --subtle: #718196;
+  --canvas: #f5f8fc;
+  --surface: #ffffff;
+  --line: #dce5ef;
+  --success: #23734f;
+  --success-bg: #e8f4ed;
+  --warning: #9d0208;
+  --warning-bg: #fff1db;
+  --danger: #d00000;
+  --danger-bg: #ffe8e5;
+  --shadow-card: 0 18px 50px rgba(17, 36, 64, 0.1);
+  --shadow-soft: 0 8px 26px rgba(17, 36, 64, 0.06);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --font-body: "Segoe UI Variable", "Segoe UI", Inter, Arial, sans-serif;
+}

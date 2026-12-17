@@ -1,0 +1,172 @@
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--navy-800);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 19px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms ease;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button-primary {
+  background: var(--accent-700);
+  color: white;
+}
+
+.button-primary:hover {
+  background: var(--accent-600);
+}
+
+.button-secondary {
+  border-color: #d3dce8;
+  background: white;
+  color: var(--navy-900);
+}
+
+.button-secondary:hover {
+  border-color: var(--accent-600);
+  color: var(--navy-800);
+}
+
+.button-full {
+  width: 100%;
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.surface-card {
+  border: 1px solid rgba(28, 54, 87, 0.08);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.form-field label {
+  color: var(--navy-800);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 13px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: var(--ink);
+  font-size: 13px;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.form-field input::placeholder {
+  color: #a4afbd;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: var(--accent-700);
+  box-shadow: 0 0 0 3px rgba(232, 93, 4, 0.24);
+}
+
+.form-field input[aria-invalid="true"],
+.form-field select[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.form-message {
+  min-height: 18px;
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.form-message.is-error {
+  color: var(--danger);
+}
+
+.form-message.is-success {
+  color: var(--success);
+}
+
+.status-badge {
+  display: inline-flex;
+  min-height: 25px;
+  align-items: center;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: var(--accent-100);
+  color: var(--navy-900);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.status-badge.is-ready {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.status-badge.is-pending {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.status-badge.is-error {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.icon-tile {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--accent-100);
+  color: var(--navy-800);
+  font-size: 15px;
+  font-weight: 850;
+}
+
+@media (max-width: 480px) {
+  .button {
+    min-height: 47px;
+    padding-inline: 15px;
+    font-size: 12px;
+  }
+}

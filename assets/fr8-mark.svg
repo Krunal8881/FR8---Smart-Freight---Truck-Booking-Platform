@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">FR8 route mark</title>
+  <rect width="48" height="48" rx="14" fill="#370617"/>
+  <path d="M11 30.5c5.4 0 5.4-13 12-13s6.3 13 13 13" fill="none" stroke="#ffba08" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="11" cy="30.5" r="3.5" fill="#fff"/>
+  <circle cx="36" cy="30.5" r="3.5" fill="#fff"/>
+</svg>

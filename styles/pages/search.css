@@ -1,0 +1,374 @@
+.customer-search-workspace {
+  margin-top: 24px;
+  scroll-margin-top: 24px;
+}
+
+.workspace-heading,
+.search-results-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.workspace-heading {
+  margin-bottom: 17px;
+}
+
+.workspace-heading .eyebrow,
+.search-results-heading .eyebrow {
+  margin-bottom: 6px;
+}
+
+.workspace-heading h2 {
+  margin: 0;
+  color: var(--navy-950);
+  font-size: 24px;
+  letter-spacing: -0.05em;
+}
+
+.workspace-heading p:last-child {
+  max-width: 650px;
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.route-search-form {
+  padding: 21px;
+}
+
+.search-fields {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  gap: 12px;
+}
+
+.search-fields .form-field {
+  min-width: 0;
+  margin-top: 0;
+}
+
+.field-unit {
+  color: var(--subtle);
+  font-weight: 500;
+}
+
+.form-field select {
+  min-height: 48px;
+  padding: 0 10px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  outline: none;
+  background-color: white;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.search-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.sample-route-button {
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: var(--navy-700);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: #b7c3d1;
+  text-underline-offset: 3px;
+}
+
+.sample-route-button:hover {
+  color: var(--navy-800);
+  text-decoration-color: var(--accent-500);
+}
+
+.sample-route-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.search-form-footer .button {
+  min-width: 160px;
+}
+
+.search-message {
+  margin: 10px 0 0;
+}
+
+.search-message:empty {
+  display: none;
+}
+
+.route-search-results {
+  margin-top: 22px;
+  padding: 21px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: #fbfcfe;
+}
+
+.search-results-heading {
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.search-results-heading h3 {
+  margin: 0;
+  color: var(--navy-950);
+  font-size: 18px;
+  letter-spacing: -0.035em;
+}
+
+.search-results-summary {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.results-count {
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #eaf0f8;
+  color: var(--navy-800);
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.search-results-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.search-result-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: white;
+}
+
+.truck-result-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 9px;
+}
+
+.truck-result-head h4 {
+  margin: 0;
+  color: var(--navy-950);
+  font-size: 14px;
+}
+
+.truck-result-head p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.truck-icon {
+  display: grid;
+  width: 33px;
+  height: 33px;
+  flex: 0 0 33px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--accent-100);
+  color: var(--navy-800);
+  font-size: 13px;
+}
+
+.quote-price {
+  margin: 18px 0 4px;
+  color: var(--navy-950);
+  font-size: 21px;
+  font-weight: 820;
+  letter-spacing: -0.04em;
+}
+
+.quote-caption {
+  margin: 0;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.price-breakdown {
+  display: grid;
+  gap: 7px;
+  margin: 15px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #edf0f4;
+}
+
+.price-breakdown div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.price-breakdown dt,
+.price-breakdown dd {
+  margin: 0;
+}
+
+.price-breakdown dd {
+  color: var(--navy-800);
+  font-weight: 700;
+  text-align: right;
+}
+
+.price-breakdown .price-total {
+  margin-top: 3px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line);
+  color: var(--navy-950);
+  font-size: 10px;
+  font-weight: 850;
+}
+
+.price-breakdown .price-total dd {
+  color: var(--navy-800);
+  font-size: 11px;
+}
+
+.rate-disclaimer {
+  margin: 14px 0 0;
+  color: var(--subtle);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.search-empty-state {
+  grid-column: 1 / -1;
+  padding: 27px 18px;
+  border: 1px dashed #c9d3df;
+  border-radius: 10px;
+  background: white;
+  text-align: center;
+}
+
+.search-empty-state h4 {
+  margin: 0;
+  color: var(--navy-950);
+  font-size: 14px;
+}
+
+.search-empty-state p {
+  max-width: 420px;
+  margin: 7px auto 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.search-empty-state button {
+  margin-top: 13px;
+  padding: 8px 11px;
+  border: 1px solid #d5deea;
+  border-radius: 7px;
+  background: white;
+  color: var(--navy-800);
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.search-empty-state button:hover {
+  border-color: var(--accent-600);
+  color: var(--navy-800);
+}
+
+@media (max-width: 980px) {
+  .search-fields {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .search-fields .form-field:nth-child(4),
+  .search-fields .form-field:nth-child(5) {
+    margin-top: 3px;
+  }
+}
+
+@media (max-width: 700px) {
+  .workspace-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .search-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 11px;
+  }
+
+  .search-fields .form-field:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .search-results-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .route-search-form,
+  .route-search-results {
+    padding: 16px;
+  }
+
+  .search-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .search-fields .form-field:last-child {
+    grid-column: auto;
+  }
+
+  .search-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .sample-route-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .search-form-footer .button {
+    width: 100%;
+  }
+
+  .search-results-list {
+    grid-template-columns: 1fr;
+  }
+
+  .search-results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
